@@ -1,0 +1,14 @@
+{
+  "name": "rogue-trader-save-editor",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Browser save game editor for Warhammer 40,000: Rogue Trader. No build step, no runtime dependencies.",
+  "type": "module",
+  "license": "MPL-2.0",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test",
+    "build": "node --test",
+    "extract-gamedata": "node tools/extract-gamedata.mjs"
+  }
+}
